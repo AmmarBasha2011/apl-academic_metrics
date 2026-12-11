@@ -1,0 +1,20 @@
+{
+  "name": "academic_metrics",
+  "package": "academic_metrics",
+  "version": "1.0.0",
+  "title": "مكتبة academic_metrics للغة APL",
+  "description": "مكتبة academic_metrics للغة APL. كلمات عربية للغة APL تلف حزمة academic_metrics.",
+  "entry": "academic_metrics_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "academic_metrics"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "academic_metrics"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-academic_metrics"
+}
