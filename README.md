@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة academic_metrics للغة APL
 
 مكتبة academic_metrics للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `academic_metrics`.
